@@ -168,7 +168,32 @@ API testing was performed using Thunder Client in VS Code.
 - Dashboard analytics
 
 ---
+# API Testing Screenshots
 
+## Create Session
+![Create Session](screenshots/create-session.png)
+
+---
+
+## Get Session
+![Get Session](screenshots/get-session.png)
+
+---
+
+## Update Session Status
+![Update Status](screenshots/update-status.png)
+
+---
+
+## Save Interview Answer
+![Save Answer](screenshots/save-answer.png)
+
+---
+
+## Completion Validation
+![Validation](screenshots/validation.png)
+
+---
 # Author
 
 Divya Sree
